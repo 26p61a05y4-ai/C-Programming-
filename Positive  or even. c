@@ -1,0 +1,16 @@
+Write a c program to check whether a number is positive and even
+#include <stdio.h >
+int main()
+{
+int n;
+printf (“Enter a number:”);
+scanf(“%d”,&n);
+if (n>0)
+{
+ if(n%2 ==0)
+{
+printf (“The number is positive and even”);
+}
+}
+return 0;
+}
