@@ -1,0 +1,13 @@
+Aim : write a c program for Local and Global  variable
+
+
+#include <stdio.h>
+Int a=10; //Global  variable 
+Int main()
+{
+Int b=20;  //Local variable 
+Printf (“Global variable = %d\n”,a);
+Printf (“Local variable = %d\n”,b);
+return 0;
+}
+
