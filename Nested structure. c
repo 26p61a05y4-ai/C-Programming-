@@ -1,0 +1,30 @@
+Write a  c program demonstrate nested structure s 
+#include <stdio.h>
+
+struct date
+{
+    int day;
+    int month;
+    int year;
+};
+
+struct student
+{
+    int rollno;
+    char name[50];
+    struct date dob;
+};
+
+int main()
+{
+    struct student s = {101, "Ravi", {15, 8, 2005}};
+
+    printf("Student Details\n");
+    printf("Roll No = %d\n", s.rollno);
+    printf("Name = %s\n", s.name);
+
+    printf("Date of Birth = %d-%d-%d\n",
+           s.dob.day, s.dob.month, s.dob.year);
+
+    return 0;
+}
