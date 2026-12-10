@@ -1,0 +1,32 @@
+Write  a c program  for finding  minimum and maximum  number
+
+#include <stdio.h>
+
+int main()
+{
+    int a, b, c, max, min;
+
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &a, &b, &c);
+
+    // Finding maximum
+    if (a >= b && a >= c)
+        max = a;
+    else if (b >= a && b >= c)
+        max = b;
+    else
+        max = c;
+
+    // Finding minimum
+    if (a <= b && a <= c)
+        min = a;
+    else if (b <= a && b <= c)
+        min = b;
+    else
+        min = c;
+
+    printf("\nMaximum number = %d", max);
+    printf("\nMinimum number = %d", min);
+
+    return 0;
+}
