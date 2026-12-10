@@ -1,0 +1,28 @@
+
+Write a c program to demonstrate self referential structure 
+#include <stdio.h>
+
+struct Node
+{
+    int data;
+    struct Node *next;
+};
+
+int main(void)
+{
+    struct Node n1, n2;
+
+    n1.data = 10;
+    n1.next = &n2;
+
+    n2.data = 20;
+    n2.next = NULL;
+
+    printf("First node: %d\n", n1.data);
+
+    printf("Second node: %d\n", (*n1.next).data);
+
+    printf("Second node: %d\n", n1.next->data);
+
+    return 0;
+}
